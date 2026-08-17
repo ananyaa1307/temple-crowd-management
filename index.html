@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temple Crowd Booking System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            🛕 <span>Temple/Event Crowd Booking System</span>
+        </div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#events">Events</a>
+            <a href="#bookings">My Bookings</a>
+        </nav>
+    </header>
+
+    <!-- Welcome Banner -->
+    <section class="hero">
+        <div>
+            <h1>Welcome to Divine Darshan!</h1>
+            <p>Your devotion,our management-Book your temple visit.</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main>
+
+        <div class="top-section">
+
+            <!-- Available Events -->
+            <section class="events-box" id="events">
+                <h2>Available Temple Events</h2>
+
+                <div class="event-container">
+
+                    <!-- Event 1 -->
+                    <div class="event-card">
+                        <img src="https://thetempleguru.com/wp-content/uploads/2023/11/Udupi-Sri-Krishna-Temple-6.jpg"
+                             alt="Temple">
+
+                        <h3>Morning Special Pooja</h3>
+
+                        <p>📅 20 Aug 2026</p>
+                        <p>⏰ 9:00 AM - 10:00 AM</p>
+                        <p>📍 Udupi Sri Krishna Temple</p>
+                        <p>♙ Capacity: 50</p>
+
+                        <button onclick="selectEvent('Morning Special Pooja')">
+                            Book Now
+                        </button>
+                    </div>
+
+                    <!-- Event 2 -->
+                    <div class="event-card">
+                        <img src="https://mangaloretourism.in/images/v2/packages/mangalore-darshan-packages-header.jpg"
+                             alt="Temple Festival">
+
+                        <h3>Temple Cultural Festival</h3>
+
+                        <p>📅 25 Aug 2026</p>
+                        <p>⏰ 10:00 AM - 12:00 PM</p>
+                        <p>📍Kudroli temple-Mangalore</p>
+                        <p>♙ Capacity: 100</p>
+
+                        <button onclick="selectEvent('Temple Cultural Festival')">
+                            Book Now
+                        </button>
+                    </div>
+
+                    <!-- Event 3 -->
+                    <div class="event-card">
+                        <img src="https://www.holidify.com/images/cmsuploads/compressed/14942749453_668c4abd60_b_20170916114445.jpg"
+                             alt="Evening Darshan">
+
+                        <h3>Evening Darshan</h3>
+
+                        <p>📅 30 Aug 2026</p>
+                        <p>⏰ 5:00 PM - 7:00 PM</p>
+                        <p>📍Shiva temple-Bangalore</p>
+                        <p>♙ Capacity: 150</p>
+
+                        <button onclick="selectEvent('Evening Darshan')">
+                            Book Now
+                        </button>
+                    </div>
+                    <!-- Event 4-->
+                     <div class="event-card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKgnK6suNdKbEvLqKZd779q913ZGq3jIDeAF567vdakw&s=10"
+                             alt="Ganapathi Homa">
+
+                        <h3>Ganapathi Homa</h3>
+
+                        <p>📅 23 Aug 2026</p>
+                        <p>⏰ 8:00 AM - 10:00 AM</p>
+                        <p>📍Ganesha temple-Udupi</p>
+                        <p>♙ Capacity: 60</p>
+
+                        <button onclick="selectEvent('Ganapathi Homa')">
+                            Book Now
+                        </button>
+                    </div> 
+                     <!-- Event 5-->
+                     <div class="event-card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQw2hZhDAgBIRxkjXH0aOFGIaEQLf4R80k66LNCxgiUYg&s=10"
+                             alt="Temple music festival">
+
+                        <h3>Temple music festival</h3>
+
+                        <p>📅 24 Aug 2026</p>
+                        <p>⏰ 5:00 PM - 8:00 PM</p>
+                        <p>📍Ananteshwar Temple-Udupi</p>
+                        <p>♙ Capacity: 120</p>
+
+                        <button onclick="selectEvent('Temple music festival')">
+                            Book Now
+                        </button>
+                    </div> 
+                     <!-- Event 6-->
+                     <div class="event-card">
+                        <img src="https://uchilamahalakshmitemple.com/wp-content/uploads/2024/09/IMG-20220827-WA0091.jpg"
+                             alt="Lakshmi Pooja">
+
+                        <h3>Lakshmi Pooja</h3>
+
+                        <p>📅 26 Aug 2026</p>
+                        <p>⏰ 6:00 PM - 8:00 PM</p>
+                        <p>📍Mahalakshmi temple-Uchila</p>
+                        <p>♙ Capacity: 80</p>
+
+                        <button onclick="selectEvent('Lakshmi Pooja')">
+                            Book Now
+                        </button>
+                    </div> 
+                </div>
+            </section>
+
+            <!-- Booking Form -->
+            <section class="booking-box">
+                <div class="booking-title">
+                    <h2>Book Your Visit</h2>
+                    <span>▣</span>
+                </div>
+
+                <form id="bookingForm">
+
+                    <label>Select Event</label>
+                    <select id="eventSelect" required>
+                        <option value="">-- Select Event --</option>
+                        <option value="Morning Special Pooja">
+                            Morning Special Pooja
+                        </option>
+                        <option value="Temple Cultural Festival">
+                            Temple Cultural Festival
+                        </option>
+                        <option value="Evening Darshan">
+                            Evening Darshan
+                        </option>
+                        <option value="Ganapathi Homa">
+                            Ganapathi Homa
+                        </option>
+                        <option value="Temple music festival">
+                            Temple music festival
+                        </option>
+                        <option value="Lakshmi Pooja">
+                            Lakshmi Pooja
+                        </option>
+                        
+                    </select>
+
+                    <label>Visitor Name</label>
+                    <input
+                        type="text"
+                        id="visitorName"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+                    <label>Contact Number</label>
+                    <input
+                        type="tel"
+                        id="contact"
+                        placeholder="Enter 10-digit mobile number"
+                        pattern="[0-9]{10}"
+                        required
+                    >
+
+                    <label>Number of Visitors</label>
+                    <input
+                        type="number"
+                        id="visitors"
+                        min="1"
+                        value="1"
+                        required
+                    >
+
+                    <button type="submit" class="submit-btn">
+                        Submit Booking
+                    </button>
+
+                </form>
+            </section>
+
+        </div>
+
+
+        <!-- My Bookings -->
+        <section class="bookings-box" id="bookings">
+
+            <h2>My Bookings</h2>
+
+            <div class="table-container">
+                <table id="bookingTable">
+
+                    <thead>
+                        <tr>
+                            <th>Booking ID</th>
+                            <th>Event Name</th>
+                            <th>Date</th>
+                            <th>Time</th>
+                            <th>Visitors</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>1</td>
+                            <td>Morning Special Pooja</td>
+                            <td>20 Aug 2026</td>
+                            <td>9:00 AM - 10:00 AM</td>
+                            <td>2</td>
+                            <td>
+                                <span class="confirmed">CONFIRMED</span>
+                            </td>
+                            <td>
+                                <button class="cancel-btn"
+                                    onclick="cancelBooking(this)">
+                                    Cancel
+                                </button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>2</td>
+                            <td>Evening Darshan</td>
+                            <td>30 Aug 2026</td>
+                            <td>5:00 PM - 7:00 PM</td>
+                            <td>3</td>
+                            <td>
+                                <span class="confirmed">CONFIRMED</span>
+                            </td>
+                            <td>
+                                <button class="cancel-btn"
+                                    onclick="cancelBooking(this)">
+                                    Cancel
+                                </button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>3</td>
+                            <td>Temple Cultural Festival</td>
+                            <td>25 Aug 2026</td>
+                            <td>10:00 AM - 12:00 PM</td>
+                            <td>4</td>
+                            <td>
+                                <span class="cancelled">CANCELLED</span>
+                            </td>
+                            <td>-</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        © 2026 Temple Crowd Booking System. All rights reserved.
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
